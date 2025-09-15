@@ -10,7 +10,6 @@ class LoginView extends GetView<AuthController> {
     final emailCtl = TextEditingController(text: 'eve.holt@reqres.in');
     final passCtl  = TextEditingController(text: 'cityslicka');
 
-    // ✅ Make sure AuthController has the default values too
     controller.email.value = emailCtl.text.trim();
     controller.password.value = passCtl.text.trim();
 
