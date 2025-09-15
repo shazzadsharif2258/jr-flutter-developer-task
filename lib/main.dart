@@ -8,8 +8,8 @@ import 'utils/theme.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  await GetStorage.init(); // local storage
-  InitialBindings().dependencies(); // register singletons
+  await GetStorage.init();
+  InitialBindings().dependencies();
   runApp(const MyApp());
 }
 
@@ -30,7 +30,7 @@ class MyApp extends StatelessWidget {
       theme: AppTheme.light,
       darkTheme: AppTheme.dark,
       themeMode: isDark ? ThemeMode.dark : ThemeMode.light,
-      initialRoute: AppPages.initial, // decides by token
+      initialRoute: AppPages.initial,
       getPages: AppPages.pages,
       debugShowCheckedModeBanner: false,
     );
